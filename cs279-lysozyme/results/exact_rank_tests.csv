@@ -1,0 +1,3 @@
+metric,spearman_rho,as_or_more_extreme,total_permutations,two_sided_p
+Volume increase,0.8827348295047495,24,720,0.03333333333333333
+Local persistence change,0.029424494316824982,704,720,0.9777777777777777

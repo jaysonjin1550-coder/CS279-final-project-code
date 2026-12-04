@@ -1,0 +1,7 @@
+mutant,reference,stability_loss_kcal_mol,cavity_volume_increase_A3
+L46A,WT*,2.7,24.3
+L99A,WT*,5.0,122.5
+L118A,WT*,3.5,66.5
+L121A,WT*,2.7,43.0
+L133A,WT,3.6,77.8
+F153A,WT*,3.5,78.9

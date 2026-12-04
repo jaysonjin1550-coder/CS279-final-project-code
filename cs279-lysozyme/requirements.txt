@@ -1,0 +1,4 @@
+# Original environment: CPython 3.13.12
+gudhi==3.13.0
+numpy==2.5.5
+matplotlib==3.11.2
